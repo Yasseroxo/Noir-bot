@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "Welcome to Vertex",     // this is what people actually see
+        state: "Welcome to Noir",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -93,7 +93,7 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#7B3FE4", // Vertex purple
+      primary: "#000000", 
       secondary: "#2F3136",
 
       // Standard status colors for success/error/warning/info messages.
@@ -161,11 +161,11 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "DH",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "DHS",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "MAD",
     },
 
     // Starting balance for new users.
@@ -214,10 +214,10 @@ export const botConfig = {
   // =========================
   tickets: {
     // Category ID where new tickets are created (null = no forced category).
-    defaultCategory: null,
+    defaultCategory: 1516550912989069483,
 
     // Role IDs allowed to manage/support tickets.
-    supportRoles: [],
+    supportRoles: [1516582371976155146],
 
     // Priority options users/staff can assign.
     priorities: {
@@ -288,10 +288,10 @@ export const botConfig = {
   // =========================
   birthday: {
     // Role ID given to users on their birthday.
-    defaultRole: null,
+    defaultRole: 1578963358982344754,
 
     // Channel ID where birthday announcements are posted.
-    announcementChannel: null,
+    announcementChannel: 1516544144443707402,
 
     // Timezone used to calculate birthday dates.
     timezone: "Africa/Casablanca",
@@ -378,9 +378,9 @@ export const botConfig = {
     defaultGoodbyeMessage:
       "👋 {user} has left {server}. We are now {memberCount} members.",
     // Channel ID for welcome messages.
-    defaultWelcomeChannel: null,
+    defaultWelcomeChannel: 1516542065700376748,
     // Channel ID for goodbye messages.
-    defaultGoodbyeChannel: null,
+    defaultGoodbyeChannel: 1516542065700376748,
   },
 
   // =========================
