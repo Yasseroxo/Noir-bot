@@ -1,66 +1,3 @@
-print("""
- 1. Check balance
- 2. Deposit money
- 3. Withdraw money
- 4. Exit """)
-
-n = int(input("Enter an option: "))
-
-balance = 0 
-
-while n == 0 or n > 4 :
-    print("unvalid choice :")
-    n = int(input("Enter an option: "))
-
-
-while n == 1 :
-    print(f"your balance is {balance} DH ")
-    print("""
- 1. Check balance
- 2. Deposit money
- 3. Withdraw money
- 4. Exit """)
-    n = int(input("Enter an option: "))
-
-
-while n == 2 :
-    new_balance = float(input("entrer votre balance: "))
-    balance = balance + new_balance
-    print(f"your balance is : {balance} DH")
-    print("""
- 1. Check balance
- 2. Deposit money
- 3. Withdraw money
- 4. Exit """)
-
-    n = int(input("Enter an option: "))
-
-
-while n == 3 :
-    whithdraw = float(input("enter how much you want to withdraw: "))
-    balance = balance - whithdraw
-    print(f"withdraw amount is -{whithdraw} DH")
-    print(f"your balance is {balance} DH")
-    print("""
- 1. Check balance
- 2. Deposit money
- 3. Withdraw money
- 4. Exit """)
-
-    n = int(input("Enter an option: "))
-
-
-while n == 4:
-    print("thank you for your service")
-    print("""
- 1. Check balance
- 2. Deposit money
- 3. Withdraw money
- 4. Exit """)
-
-    n = int(input("Enter an option: "))
-
-
 
 import { logger } from '../utils/logger.js';
 
@@ -78,7 +15,7 @@ export const botConfig = {
     status: "online",
 
     // Activity lines shown under the bot name.
-    // `type` number mapping from Discord:
+    // `type` number mapping from Dixscord:
     // 0 = Playing
     // 1 = Streaming
     // 2 = Listening
@@ -125,16 +62,16 @@ export const botConfig = {
   applications: {
     // Default questions shown when someone fills out an application.
     defaultQuestions: [
-      { question: "What is your name?", required: true },
-      { question: "How old are you?", required: true },
-      { question: "Why do you want to join?", required: true },
+      { question: "l2ism lkarim?", required: true },
+      { question: "ch7al 3ndk mn 3am?", required: true },
+      { question: "chno l 2idafa li ghatzidna ", required: true },
     ],
 
     // Embed colors by application status.
     statusColors: {
-      pending: "#FFA500",
-      approved: "#00FF00",
-      denied: "#FF0000",
+      pending: "#006499",
+      approved: "#00ff23",
+      denied: "#ff0000",
     },
 
     // How long users must wait before submitting another application (hours).
@@ -157,13 +94,13 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
-      secondary: "#2F3136",
+      primary: "#000000",
+      secondary: "#7b7b7b",
 
       // Standard status colors for success/error/warning/info messages.
       success: "#57F287",
-      error: "#ED4245",
-      warning: "#FEE75C",
+      error: "#a10000",
+      warning: "#cc0000",
       info: "#3498DB",
 
       // Neutral utility colors.
@@ -205,7 +142,7 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Titan Bot",
+      text: "Noir Bot",
       // Footer icon URL (null = no icon).
       icon: null,
     },
@@ -225,18 +162,18 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "DH",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "DHS",
       // Currency symbol shown in balances.
-      symbol: "$",
+      symbol: "MAD",
     },
 
     // Starting balance for new users.
     startingBalance: 0,
 
     // Maximum bank amount before upgrades (if upgrades are used).
-    baseBankCapacity: 100000,
+    baseBankCapacity: 50000,
 
     // Daily reward amount.
     dailyAmount: 100,
@@ -278,10 +215,10 @@ export const botConfig = {
   // =========================
   tickets: {
     // Category ID where new tickets are created (null = no forced category).
-    defaultCategory: null,
+    defaultCategory: 1516550912989069483,
 
     // Role IDs allowed to manage/support tickets.
-    supportRoles: [],
+    supportRoles: [1516582371976155146],
 
     // Priority options users/staff can assign.
     priorities: {
@@ -352,10 +289,10 @@ export const botConfig = {
   // =========================
   birthday: {
     // Role ID given to users on their birthday.
-    defaultRole: null,
+    defaultRole: 1578963358982344754,
 
     // Channel ID where birthday announcements are posted.
-    announcementChannel: null,
+    announcementChannel: 1516544144443707402,
 
     // Timezone used to calculate birthday dates.
     timezone: "UTC",
@@ -388,8 +325,8 @@ export const botConfig = {
 
       // Allowed safety limits for account-age requirements.
       // 1 = minimum day, 365 = maximum days.
-      minAccountAge: 1,
-      maxAccountAge: 365,
+      minAccountAge: 7,
+      maxAccountAge: 3000,
 
       // If true, user receives a DM after verification.
       sendDMNotification: true,
@@ -442,9 +379,9 @@ export const botConfig = {
     defaultGoodbyeMessage:
       "{user} has left the server. We now have {memberCount} members.",
     // Channel ID for welcome messages.
-    defaultWelcomeChannel: null,
+    defaultWelcomeChannel: 1516542065700376748,
     // Channel ID for goodbye messages.
-    defaultGoodbyeChannel: null,
+    defaultGoodbyeChannel: 1516542065700376748,
   },
 
   // =========================
