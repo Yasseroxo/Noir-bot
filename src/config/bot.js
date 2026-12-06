@@ -1,4 +1,3 @@
-
 import { logger } from '../utils/logger.js';
 
 export const botConfig = {
@@ -15,7 +14,7 @@ export const botConfig = {
     status: "online",
 
     // Activity lines shown under the bot name.
-    // `type` number mapping from Dixscord:
+    // `type` number mapping from Discord:
     // 0 = Playing
     // 1 = Streaming
     // 2 = Listening
@@ -25,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        state: "Welcome to Vertex",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -62,16 +61,16 @@ export const botConfig = {
   applications: {
     // Default questions shown when someone fills out an application.
     defaultQuestions: [
-      { question: "l2ism lkarim?", required: true },
-      { question: "ch7al 3ndk mn 3am?", required: true },
-      { question: "chno l 2idafa li ghatzidna ", required: true },
+      { question: "What is your name?", required: true },
+      { question: "How old are you?", required: true },
+      { question: "Why do you want to join?", required: true },
     ],
 
     // Embed colors by application status.
     statusColors: {
-      pending: "#006499",
-      approved: "#00ff23",
-      denied: "#ff0000",
+      pending: "#FFA500",
+      approved: "#00FF00",
+      denied: "#FF0000",
     },
 
     // How long users must wait before submitting another application (hours).
@@ -94,13 +93,13 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#000000",
-      secondary: "#7b7b7b",
+      primary: "#7B3FE4", // Vertex purple
+      secondary: "#2F3136",
 
       // Standard status colors for success/error/warning/info messages.
       success: "#57F287",
-      error: "#a10000",
-      warning: "#cc0000",
+      error: "#ED4245",
+      warning: "#FEE75C",
       info: "#3498DB",
 
       // Neutral utility colors.
@@ -142,7 +141,7 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Noir Bot",
+      text: "Vertex",
       // Footer icon URL (null = no icon).
       icon: null,
     },
@@ -162,18 +161,18 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "DH",
+      name: "coins",
       // Plural display name.
-      namePlural: "DHS",
+      namePlural: "coins",
       // Currency symbol shown in balances.
-      symbol: "MAD",
+      symbol: "$",
     },
 
     // Starting balance for new users.
     startingBalance: 0,
 
     // Maximum bank amount before upgrades (if upgrades are used).
-    baseBankCapacity: 50000,
+    baseBankCapacity: 100000,
 
     // Daily reward amount.
     dailyAmount: 100,
@@ -215,10 +214,10 @@ export const botConfig = {
   // =========================
   tickets: {
     // Category ID where new tickets are created (null = no forced category).
-    defaultCategory: 1516550912989069483,
+    defaultCategory: null,
 
     // Role IDs allowed to manage/support tickets.
-    supportRoles: [1516582371976155146],
+    supportRoles: [],
 
     // Priority options users/staff can assign.
     priorities: {
@@ -289,13 +288,13 @@ export const botConfig = {
   // =========================
   birthday: {
     // Role ID given to users on their birthday.
-    defaultRole: 1578963358982344754,
+    defaultRole: null,
 
     // Channel ID where birthday announcements are posted.
-    announcementChannel: 1516544144443707402,
+    announcementChannel: null,
 
     // Timezone used to calculate birthday dates.
-    timezone: "UTC",
+    timezone: "Africa/Casablanca",
   },
 
   // =========================
@@ -303,10 +302,10 @@ export const botConfig = {
   // =========================
   verification: {
     // Message shown when posting the verification panel.
-    defaultMessage: "Click the button below to verify yourself and gain access to the server!",
+    defaultMessage: "📜 Read the rules, then click the button below to verify and unlock Vertex!",
 
     // Text on the verification button.
-    defaultButtonText: "Verify",
+    defaultButtonText: "✅ Verify",
 
     // Automatic verification behavior.
     autoVerify: {
@@ -325,8 +324,8 @@ export const botConfig = {
 
       // Allowed safety limits for account-age requirements.
       // 1 = minimum day, 365 = maximum days.
-      minAccountAge: 7,
-      maxAccountAge: 3000,
+      minAccountAge: 1,
+      maxAccountAge: 365,
 
       // If true, user receives a DM after verification.
       sendDMNotification: true,
@@ -373,15 +372,15 @@ export const botConfig = {
     // Welcome template posted when a user joins.
     // Placeholders: {user}, {server}, {memberCount}
     defaultWelcomeMessage:
-      "Welcome {user} to {server}! We now have {memberCount} members!",
+      "Welcome {user} to {server}! 🎉 Please read the rules and verify to unlock the server. You are member #{memberCount}!",
     // Goodbye template posted when a user leaves.
     // Placeholders: {user}, {memberCount}
     defaultGoodbyeMessage:
-      "{user} has left the server. We now have {memberCount} members.",
+      "👋 {user} has left {server}. We are now {memberCount} members.",
     // Channel ID for welcome messages.
-    defaultWelcomeChannel: 1516542065700376748,
+    defaultWelcomeChannel: null,
     // Channel ID for goodbye messages.
-    defaultGoodbyeChannel: 1516542065700376748,
+    defaultGoodbyeChannel: null,
   },
 
   // =========================
@@ -435,13 +434,13 @@ export const botConfig = {
   // GENERIC BOT MESSAGES
   // =========================
   messages: {
-    noPermission: "You do not have permission to use this command.",
-    cooldownActive: "Please wait {time} before using this command again.",
+    noPermission: "⛔ You do not have permission to use this command.",
+    cooldownActive: "⏳ Please wait {time} before using this command again.",
     errorOccurred: "An error occurred while executing this command.",
     missingPermissions:
       "I am missing required permissions to perform this action.",
     commandDisabled: "This command has been disabled.",
-    maintenanceMode: "The bot is currently in maintenance mode.",
+    maintenanceMode: "🛠️ Vertex bot is in maintenance mode. Try again later.",
   },
 
   // =========================
